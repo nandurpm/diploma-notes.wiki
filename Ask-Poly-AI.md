@@ -28,7 +28,21 @@ The system can search
 when API is unavailable.
 
 ---
-
+User Question
+        │
+        ▼
+ Ask Poly AI
+        │
+ ┌──────┴──────┐
+ │             │
+API Online   API Offline
+ │             │
+ ▼             ▼
+AI Model   Local Knowledge Base
+                  │
+      ┌───────────┼────────────┐
+      ▼           ▼            ▼
+   JSON      Markdown      HTML Lessons
 ## Future Plans
 
 - Voice Support
