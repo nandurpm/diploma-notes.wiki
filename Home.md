@@ -9,8 +9,6 @@
 
 > Kerala Polytechnic Digital Learning Platform
 
----rm
-
 ---
 
 ## 🌐 Website
