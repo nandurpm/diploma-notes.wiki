@@ -1,0 +1,21 @@
+# Development Workflow
+
+```mermaid
+gitGraph
+
+commit
+
+branch feature
+
+checkout feature
+
+commit
+
+commit
+
+checkout main
+
+merge feature
+
+commit
+```
