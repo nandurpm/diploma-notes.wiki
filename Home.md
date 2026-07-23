@@ -2,6 +2,10 @@
 ## **🎓 POLY PMNA**
 ## Digital Learning Platform for Kerala Polytechnic Students
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a1990402-6386-4ff6-bdd2-0158298cb205" width="180" alt="POLY PMNA Logo">
+</p>
+
 ![GitHub last commit](https://img.shields.io/github/last-commit/nandurpm/diploma-notes)
 
 ![GitHub Repo stars](https://img.shields.io/github/stars/nandurpm/diploma-notes)
