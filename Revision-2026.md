@@ -25,11 +25,19 @@ Revision 2026 is the latest Kerala Polytechnic curriculum supported by POLY PMNA
 ```
 revision-2026-content/
 
-├── departments/
-├── lessons/
-├── syllabus/
-├── model-question-papers/
-└── assets/
+Revision 2026
+│
+├── Overview
+├── Objectives
+├── Folder Structure
+├── Departments
+├── Semesters
+├── Subject Codes
+├── Lesson Structure
+├── Module Format
+├── Question Papers
+├── PDF Support
+├── Future Improvements
 ```
 
 ---
