@@ -1,48 +1,90 @@
-# 📚 POLY PMNA Documentation
+# 🎓 POLY PMNA
 
-Welcome to the official documentation for the **Diploma Notes** project.
+> Kerala Polytechnic Digital Learning Platform
 
-🌐 Website
+---
+
+## 🌐 Website
 
 https://polypmna.dpdns.org
 
 ---
 
-## About
+## ✨ Features
 
-POLY PMNA is a free educational platform developed for Kerala Polytechnic students.
-
-### Main Features
-
-- 📘 Revision 2026
-- 📗 Revision 2021
-- 📕 Revision 2015
-- 📚 Lesson Notes
-- 🤖 Ask Poly AI
-- 📝 Daily Quiz
-- 📄 Model Question Papers
-- 📱 Offline APK
-- 🛠 Engineering Tools
+| Feature | Status |
+|----------|--------|
+| Revision 2026 | ✅ |
+| Revision 2021 | ✅ |
+| Revision 2015 | ✅ |
+| Lesson Notes | 🚧 |
+| Ask Poly AI | ✅ |
+| Daily Quiz | ✅ |
+| Engineering Tools | ✅ |
+| Offline APK | 🚧 |
 
 ---
 
-## Quick Links
+## 📖 Documentation
 
-- Getting Started
-- Repository Structure
-- Website Architecture
-- Revision 2026
-- Lesson HTML Standard
-- Ask Poly AI
-- Deployment
-- Roadmap
+### 🚀 Getting Started
+
+Learn how the project works.
+
+➡ [[Getting Started]]
 
 ---
 
-## Repository
+### 🏗 Project Architecture
 
-https://github.com/nandurpm/diploma-notes
+Understand the website architecture.
+
+➡ [[System Architecture]]
+
+➡ [[Website Architecture]]
 
 ---
 
-Made by **Nandakumar M**
+### 📚 Lesson Documentation
+
+- [[Revision 2026]]
+- [[Lesson HTML Standard]]
+- [[Lesson Generation Workflow]]
+
+---
+
+### 🤖 AI
+
+Documentation for Ask Poly AI.
+
+➡ [[Ask Poly AI]]
+
+---
+
+### 🚀 Deployment
+
+Deployment guide.
+
+➡ [[Deployment]]
+
+---
+
+### 🗺 Project Roadmap
+
+Future improvements.
+
+➡ [[Roadmap]]
+
+---
+
+## 👨‍💻 Developer
+
+**Nandakumar M**
+
+Electrical & Electronics Design Engineer
+
+Johnson Lifts & Escalators
+
+---
+
+Made with ❤️ using GitHub
