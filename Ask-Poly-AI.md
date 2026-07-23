@@ -1,38 +1,19 @@
-# Ask Poly AI
+## Request Flow
 
-## Overview
+```mermaid
+flowchart LR
 
-Ask Poly AI is an AI assistant integrated into POLY PMNA.
+Student --> AskPolyAI
 
----
+AskPolyAI --> API
 
-## Features
+API --> Response
 
-- Answer student questions
-- Explain concepts
-- Search lesson notes
-- Work with API
-- Offline fallback
+AskPolyAI --> Offline
 
----
+Offline --> JSON
 
-## Offline Knowledge Base
+Offline --> Markdown
 
-The system can search
-
-- JSON files
-- Markdown files
-- Lesson HTML
-- FAQ
-
-when API is unavailable.
-
----
-
-
-## Future Plans
-
-- Voice Support
-- OCR
-- Malayalam Support
-- Image Understanding
+Offline --> LessonHTML
+```
