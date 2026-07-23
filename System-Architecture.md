@@ -1,6 +1,4 @@
-# System Architecture
-
-## Overall Architecture
+# 🏗️ System Architecture
 
 ```mermaid
 flowchart TD
@@ -27,7 +25,7 @@ G --> J[Offline Knowledge Base]
 
 J --> K[JSON Files]
 
-J --> L[Lesson HTML]
+J --> L[Markdown Files]
 
-J --> M[FAQs]
+J --> M[Lesson HTML]
 ```
