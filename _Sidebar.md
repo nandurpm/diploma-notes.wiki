@@ -1,4 +1,4 @@
-# 📚 POLY PMNA Documentation
+# 📚 POLY PMNA
 
 ---
 
