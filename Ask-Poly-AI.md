@@ -43,6 +43,8 @@ AI Model   Local Knowledge Base
       ┌───────────┼────────────┐
       ▼           ▼            ▼
    JSON      Markdown      HTML Lessons
+
+
 ## Future Plans
 
 - Voice Support
