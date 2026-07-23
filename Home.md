@@ -1,5 +1,5 @@
 # 🎓 POLY PMNA
-### Digital Learning Platform for Kerala Polytechnic Students
+## Digital Learning Platform for Kerala Polytechnic Students
 
 ![GitHub last commit](...)
 ![GitHub Repo stars](...)
