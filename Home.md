@@ -10,6 +10,10 @@
 
 # 🎓 POLY PMNA
 
+### Digital Learning Platform for Kerala Polytechnic Students
+
+# 🎓 POLY PMNA
+
 > Kerala Polytechnic Digital Learning Platform
 
 ---
