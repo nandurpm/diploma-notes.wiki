@@ -1,21 +1,15 @@
 # 🎓 POLY PMNA
-
 ### Digital Learning Platform for Kerala Polytechnic Students
 
-![GitHub last commit](https://img.shields.io/github/last-commit/nandurpm/diploma-notes)
-
-![GitHub Repo stars](https://img.shields.io/github/stars/nandurpm/diploma-notes)
-
-![GitHub forks](https://img.shields.io/github/forks/nandurpm/diploma-notes)
-
-![License](https://img.shields.io/badge/license-MIT-blue)
-
-![Website](https://img.shields.io/badge/Website-Online-brightgreen)
-
-
-# 🎓 POLY PMNA
+![GitHub last commit](...)
+![GitHub Repo stars](...)
+![GitHub forks](...)
+![License](...)
+![Website](...)
 
 > Kerala Polytechnic Digital Learning Platform
+
+---rm
 
 ---
 
