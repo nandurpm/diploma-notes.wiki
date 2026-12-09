@@ -104,3 +104,13 @@ Johnson Lifts & Escalators
 ---
 
 Made with ❤️ using GitHub
+
+## Project quick reference
+
+A learning-resource repository organized by Kerala Polytechnic curriculum revision, department, semester, and subject.
+
+Choose your curriculum revision and subject first. The README maps the site files and service directories for contributors.
+
+Verify the subject code and revision before sharing a resource. Keep student information out of reports.
+
+[Maintained README](https://github.com/nandurpm/diploma-notes#readme)
